@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Meeting Agenda Builder — ERA | CODE X</title><link rel="stylesheet" href="style.css"></head><body><main class="wrap">
+<header class="hero"><div class="eyebrow">ERA | CODE X · Productivity</div><h1>Meeting Agenda Builder</h1><p class="lead">Build a timed meeting agenda with owners, a live timeline and one-tap copy.</p></header>
+<section class="card"><div class="grid g2">
+<label>Meeting title<input id="title" value="Weekly Team Meeting"></label>
+<label>Start time<input id="start" type="time" value="10:00"></label></div>
+<div class="grid g3" style="margin-top:12px">
+<label class="grow">Agenda item<input id="itemTitle" placeholder="e.g. Project updates"></label>
+<label>Minutes<input id="itemMins" type="number" min="1" max="240" value="15"></label>
+<label>Owner<input id="itemOwner" placeholder="Name"></label></div>
+<div class="row" style="margin-top:12px"><button class="btn" id="addItem">Add Item</button>
+<button class="btn ghost" id="template">Load Template</button><button class="btn ghost" id="copyBtn">Copy Agenda</button>
+<button class="btn ghost" id="printBtn">Print</button><button class="btn ghost" id="clearAll">Clear</button></div>
+<p class="msg" id="msg"></p></section>
+<section class="card"><h2>Timeline</h2><div class="grid g3">
+<div class="stat"><b id="totalMins">0</b><span>Total Minutes</span></div>
+<div class="stat"><b id="endTime">—</b><span>Ends At</span></div>
+<div class="stat"><b id="itemCount">0</b><span>Items</span></div></div>
+<div id="list" class="grid" style="margin-top:14px"></div></section>
+<footer>DEVELOPER : PROFESSOR | PARI<br>TEAM : ERA | FAMILY<br>OWNER : 923369562099<br>
+<a class="join" href="https://whatsapp.com/channel/0029VbBGjOwHLHQS9vUIIl27" target="_blank" rel="noopener">★ Join WhatsApp Channel</a></footer>
+</main><script src="script.js"></script></body></html>
